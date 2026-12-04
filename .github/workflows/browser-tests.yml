@@ -24,6 +24,8 @@ jobs:
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
             project-edition: "experience"
+            setup-jobs-runner: 'blacksmith-2vcpu-ubuntu-2604'
+            browser-tests-runner: 'blacksmith-4vcpu-ubuntu-2604'
             project-version: ${{ github.event.inputs.project-version }}
             test-suite: "--profile=regression --suite=experience"
             test-setup-phase-1: "--profile=regression --suite=setup-experience --tags=~@part2 --mode=standard"
@@ -40,6 +42,8 @@ jobs:
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
             project-edition: "experience"
+            setup-jobs-runner: 'blacksmith-2vcpu-ubuntu-2604'
+            browser-tests-runner: 'blacksmith-4vcpu-ubuntu-2604'
             project-version: ${{ github.event.inputs.project-version }}
             test-suite: "--profile=regression --suite=experience"
             test-setup-phase-1: "--profile=regression --suite=setup-experience --tags=~@part2 --mode=standard"
@@ -55,6 +59,8 @@ jobs:
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
             project-edition: "experience"
+            setup-jobs-runner: 'blacksmith-2vcpu-ubuntu-2604'
+            browser-tests-runner: 'blacksmith-4vcpu-ubuntu-2604'
             project-version: ${{ github.event.inputs.project-version }}
             test-suite: "--profile=regression --suite=experience"
             test-setup-phase-1: "--profile=regression --suite=setup-experience --tags=~@part2 --mode=standard"
@@ -70,6 +76,8 @@ jobs:
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
             project-edition: "experience"
+            setup-jobs-runner: 'blacksmith-2vcpu-ubuntu-2604'
+            browser-tests-runner: 'blacksmith-4vcpu-ubuntu-2604'
             project-version: ${{ github.event.inputs.project-version }}
             test-suite: "--profile=browser --suite=page-builder"
             test-setup-phase-1: "--mode=standard --profile=setup --suite=MapHost"
@@ -82,6 +90,8 @@ jobs:
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
             project-edition: "experience"
+            setup-jobs-runner: 'blacksmith-2vcpu-ubuntu-2604'
+            browser-tests-runner: 'blacksmith-4vcpu-ubuntu-2604'
             project-version: ${{ github.event.inputs.project-version }}
             test-suite: "--profile=browser --suite=page-builder"
             test-setup-phase-1: "--mode=standard --profile=setup --suite=MapURI"
@@ -94,6 +104,8 @@ jobs:
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
             project-edition: "experience"
+            setup-jobs-runner: 'blacksmith-2vcpu-ubuntu-2604'
+            browser-tests-runner: 'blacksmith-4vcpu-ubuntu-2604'
             project-version: ${{ github.event.inputs.project-version }}
             test-suite: "--profile=browser --suite=page-builder"
             test-setup-phase-1: "--mode=standard --profile=setup --suite=URIElement"
@@ -106,6 +118,8 @@ jobs:
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
             project-edition: "experience"
+            setup-jobs-runner: 'blacksmith-2vcpu-ubuntu-2604'
+            browser-tests-runner: 'blacksmith-4vcpu-ubuntu-2604'
             project-version: ${{ github.event.inputs.project-version }}
             test-suite: "--profile=browser --suite=page-builder"
             test-setup-phase-1: "--mode=standard --profile=setup --suite=CompoundMapURIMapHost"
@@ -118,6 +132,8 @@ jobs:
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
             project-edition: "experience"
+            setup-jobs-runner: 'blacksmith-2vcpu-ubuntu-2604'
+            browser-tests-runner: 'blacksmith-4vcpu-ubuntu-2604'
             project-version: ${{ github.event.inputs.project-version }}
             setup: "doc/docker/base-dev.yml:doc/docker/multihost.yml:doc/docker/db-postgresql18.yml:doc/docker/selenium.yml"
             test-suite: '--mode=standard --profile=siteFactory --suite=verify'

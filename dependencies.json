@@ -5,31 +5,31 @@
             "requirement": "dev-IBX-8090-edition-provisioning-command as 5.0.x-dev",
             "repositoryUrl": "https://github.com/ibexa/installer.git",
             "package": "ibexa/installer",
-            "shouldBeAddedAsVCS": true
+            "shouldBeAddedAsVCS": false
         },
         {
             "requirement": "dev-IBX-8090-location-functions as 5.0.x-dev",
             "repositoryUrl": "https://github.com/ibexa/migrations.git",
             "package": "ibexa/migrations",
-            "shouldBeAddedAsVCS": true
+            "shouldBeAddedAsVCS": false
         },
         {
             "requirement": "dev-IBX-8090-migration-provisioner as 5.0.x-dev",
             "repositoryUrl": "https://github.com/ibexa/taxonomy.git",
             "package": "ibexa/taxonomy",
-            "shouldBeAddedAsVCS": true
+            "shouldBeAddedAsVCS": false
         },
         {
             "requirement": "dev-IBX-8090-folder-remote-ids as 5.0.x-dev",
             "repositoryUrl": "https://github.com/ibexa/form-builder.git",
             "package": "ibexa/form-builder",
-            "shouldBeAddedAsVCS": true
+            "shouldBeAddedAsVCS": false
         },
         {
             "requirement": "dev-IBX-8090-folder-remote-ids as 5.0.x-dev",
             "repositoryUrl": "https://github.com/ibexa/site-factory.git",
             "package": "ibexa/site-factory",
-            "shouldBeAddedAsVCS": true
+            "shouldBeAddedAsVCS": false
         }
     ]
 }

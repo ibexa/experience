@@ -1,5 +1,5 @@
 {
-    "recipesEndpoint": "https://api.github.com/repos/ibexa/recipes-dev/contents/index.json?ref=flex/pull-299",
+    "recipesEndpoint": "",
     "packages": [
         {
             "requirement": "dev-IBX-8090-edition-provisioning-command-6.0 as 6.0.x-dev",
